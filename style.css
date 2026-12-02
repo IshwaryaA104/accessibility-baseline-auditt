@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background-image: url("img.webp");
+    
+}
+.portfolio-card {
+    width: 100%;
+    max-width: 800px;
+    background: rgba(56, 36, 61, 0.94);
+    color: #FFF0F5;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #C58FA5;
+    box-shadow: 0 10px 30px rgba(50, 20, 40, 0.3);
+    text-align: center;
+}
+.profile {
+    margin-bottom: 25px;
+}
+
+.profile-img {
+    width: 65px;
+    height: 65px;
+    background: #B45F83;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+}
+
+.profile h1 {
+    color: #FFF0F5;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.role {
+    color: #F4BFD2;
+    margin-bottom: 12px;
+}
+
+.about {
+    color: #E8DCEB;
+    line-height: 1.6;
+    font-size: 14px;
+}
+hr {
+    border: none;
+    border-top: 2px solid #C58FA5;
+    margin: 20px 0;
+}
+.section {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.section h2 {
+    color: #F4BFD2;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills span {
+    background: #FCE4EC;
+    color: #873D65;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.project {
+    background: #FFF8FA;
+    color: #493449;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.project h3 {
+    color: #873D65;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.project p {
+    color: #493449;
+    font-size: 13px;
+}
+.section p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.buttons a {
+    background: #B45F83;
+    color: white;
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background: #873D65;
+}
+button {
+    background: #B45F83;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #873D65;
+    transform: scale(1.05);
+}
+
+#message {
+    color: #F4BFD2;
+    margin-top: 12px;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    .portfolio-card {
+        padding: 20px;
+    }
+
+    .profile h1 {
+        font-size: 22px;
+    }
+
+    .section h2 {
+        font-size: 16px;
+    }
+}
